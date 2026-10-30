@@ -129,12 +129,59 @@ My portfolio is now live and publicly accessible at [https://komaneOratilwe.gith
 
 ---
 
-## References
+## Agile Portfolio – GoClean Project
 
-**Prima Inderlal**  
-WIL Coordinator — Department of Information Technology, CPUT  
-✉️ inderlalp@cput.ac.za | 📞 021 460 3994
+### 1. Agile Team Charter
 
----
+**Evidence:**
+My purpose on this project is to help design, build and launch GoClean, a web-based laundry pickup and delivery service. My working agreements are a daily stand-up, weekly sprints from Tuesday to Friday, updating my Trello tasks on the day they are done, and only counting work as "done" once it is tested and documented. My role is Scrum Master / Project Manager and Backend Lead: I organise sprints and meetings, manage tasks, and develop the backend logic and APIs.
+
+**Reflection:**
+Writing the charter made me decide how I would work before building. Agreeing on my role early meant I knew what I was responsible for. I learned that a charter must be a living document: I simplified my first draft to the agreements I would actually follow. Next time I would review it at the end of every sprint.
+
+### 2. User Stories and Tasks
+
+**Evidence:**
+User stories follow the format "As a [user], I want [feature], so that [benefit]." For example: *As a customer, I want to securely log into my account, so that my information stays protected.* Each story is split into tasks. For the Login Page the tasks are: design the login screen, set up the Users table, build the login API, test the error handling, and document the setup.
+
+![Trello card with checklist](trello-card.png)
+
+**Reflection:**
+My first backlog was grouped under phase names like "Idea and Validation". My lecturer explained that a backlog should describe real things being built, with specific tasks. Rewriting the items as user stories made me think about who benefits and why, not just what to build.
+
+### 3. Product Backlog
+
+**Evidence:**
+My Product Backlog is on a Trello board called "GoClean app". It holds over 100 items covering design, backend, frontend, testing, deployment and documentation, each written as a user story.
+
+![Product backlog](trello-backlog.png)
+
+[View the Trello board](PASTE-YOUR-TRELLO-LINK-HERE)
+
+**Reflection:**
+The backlog showed me the difference between everything we might do and the plan for one week. Having it all in one place meant nothing was lost. Next time I would add priority labels (must have, should have, could have) from the start.
+
+### 4. Sprint Backlog
+
+**Evidence:**
+I pull items from the Product Backlog into weekly sprints. Sprint 1 (21 to 24 July) covered idea validation, surveys and competitor research. Sprint 2 (28 to 31 July) covered wireframes and the landing page code. Sprint 3 (4 to 7 August) covered the brand guide and class presentation. Cards move from To Do to Doing to Done as work happens.
+
+![Sprint board](trello-sprint.png)
+
+**Reflection:**
+Pulling a few items into each sprint made 100+ items feel manageable. Some sprints changed: the brand guide took priority in early August, so the Login page coding moved to the next sprint. I learned a sprint backlog should be adjusted honestly, not forced.
+
+### 5. Agile Logbook
+
+**Evidence:**
+My logbook records what I completed, what I planned and what blocked me for each day, plus a weekly taskboard and walkthrough.
+
+- [Logbook 14 to 17 July](PRP37XS_Agile_Logbook_14-17_July.docx)
+- [Logbook 21 to 24 July](PRP37XS_Agile_Logbook_21-24_July.docx)
+- [Logbook 28 to 31 July](PRP37XS_Agile_Logbook_28-31_July.docx)
+- [Logbook 4 to 7 August](PRP37XS_Agile_Logbook_4-7_August.docx)
+
+**Reflection:**
+Looking back across the entries, I can see my plan change from presenting the idea, to wireframes, to coding, to branding. The impediments section helped most, because naming blockers like learning Trello meant I fixed them sooner. In future I would write the entry at the end of each day so the detail is more accurate.
 
 *© 2026 Oratilwe Cathrine Komane — Cape Town, South Africa*
