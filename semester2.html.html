@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semester 2 – Agile Portfolio – Oratilwe Cathrine Komane</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><div class="wrap">
+<a class="brand" href="index.html">Oratilwe Komane</a>
+<a class="l" href="index.html">Home</a><a class="l" href="semester1.html">Semester 1</a><a class="l on" href="semester2.html">Semester 2</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<h1>Agile Portfolio: GoClean</h1>
+<p>Evidence and structured reflection for the five Agile artefacts from our GoClean project, a web-based laundry pickup and delivery service.</p>
+</div></header>
+
+<section><div class="wrap">
+<h2>1. Agile Team Charter</h2>
+<p class="sub">The social contract that defines our purpose, values, roles and working rules.</p>
+<div class="card">
+<h3>Evidence</h3>
+<p><b>Purpose:</b> to design, build and launch GoClean so customers can book, pay for and track laundry pickup and delivery from their phone.</p>
+<p><b>Values:</b> open communication, accountability, respect for each other's ideas, and delivering a working increment every sprint.</p>
+<table>
+<tr><th>Agile role</th><th>Technical role</th></tr>
+<tr><td><b>Scrum Master / Project Manager (me)</b></td><td><b>Backend Lead: sprints, meetings, tasks, backend logic and APIs</b></td></tr>
+<tr><td>Product Owner</td><td>UI/UX Designer and Frontend Lead</td></tr>
+<tr><td>Development Team Member</td><td>Database Administrator</td></tr>
+<tr><td>Development Team Member</td><td>QA / Test Engineer</td></tr>
+<tr><td>Development Team Member</td><td>DevOps and Documentation Lead</td></tr>
+</table>
+<p><b>Working agreements:</b> a daily stand-up (done, next, blockers); weekly sprints from Tuesday to Friday; one task per member per day; each member updates their own Trello checklist item the day it is done.</p>
+<p><b>Definition of done:</b> a task is only done once it is tested and documented.</p>
+<p><b>Conflict handling:</b> disagreements are discussed openly in the team first, and I escalate to the lecturer only if they stay unresolved.</p>
+<figure><img src="team-roles.jpeg" alt="Team roles table" onerror="this.parentElement.style.display='none'"><figcaption>Team roles and responsibilities for the GoClean project.</figcaption></figure>
+</div>
+<div class="reflect"><b>Reflection (STAR)</b><dl class="star">
+<dt>Situation</dt><dd>At the start of GoClean the team had five people, different skills and no agreed way of working.</dd>
+<dt>Task</dt><dd>Define our purpose, roles and rules in a charter so everyone knew what they owned.</dd>
+<dt>Action</dt><dd>We assigned Agile and technical roles, agreed on stand-ups, Tuesday to Friday sprints and a definition of done, and I simplified my first draft to rules we would really follow.</dd>
+<dt>Result</dt><dd>Ownership was clear from the start. I learned a charter must be a living document, so next time I would review it at the end of every sprint.</dd></dl></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>2. User Stories and Tasks</h2>
+<p class="sub">Features written from the user's point of view, then broken into tasks.</p>
+<div class="card">
+<h3>Evidence</h3>
+<table>
+<tr><th>User story</th><th>Tasks</th></tr>
+<tr><td>As a customer, I want to log in securely, so that my account and information stay protected.</td><td>Design the login screen<br>Create the Users table for credentials<br><b>Build the login API (mine)</b><br>Test login error handling<br>Document the login setup</td></tr>
+<tr><td>As a customer, I want to book a pickup time slot, so that laundry collection fits my schedule.</td><td>Design the date and time picker<br>Store orders and time slots<br><b>Build the order-creation logic (mine)</b><br>Test form validation and double booking<br>Document the order flow</td></tr>
+<tr><td>As a customer, I want to track my order status, so that I know when my laundry will be delivered.</td><td>Design the status tracker<br>Store and update order status<br><b>Build the tracking API (mine)</b><br>Test status accuracy<br>Document the tracking feature</td></tr>
+<tr><td>As an admin, I want to assign a driver to an order, so that pickups are handled efficiently.</td><td>Design the driver view<br>Link drivers to orders<br><b>Build the driver assignment API (mine)</b><br>Test that no order is left unassigned<br>Document the assignment process</td></tr>
+</table>
+<figure><img src="trello-card.png" alt="Trello card with user story checklist" onerror="this.parentElement.style.display='none'"><figcaption>A Trello card with its checklist of tasks.</figcaption></figure>
+</div>
+<div class="reflect"><b>Reflection (STAR)</b><dl class="star">
+<dt>Situation</dt><dd>My first backlog was grouped under phase names like "Idea and Validation", and the tasks were vague.</dd>
+<dt>Task</dt><dd>Rewrite the work as real user stories with a specific task for each role.</dd>
+<dt>Action</dt><dd>After my lecturer's feedback I rewrote items in the "As a customer, I want..., so that..." format and split each story into five role-based tasks.</dd>
+<dt>Result</dt><dd>The backlog now describes things we actually build and who does what. I learned to ask who benefits and why before deciding what to build.</dd></dl></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>3. Product Backlog</h2>
+<p class="sub">The prioritised list of everything needed to deliver GoClean.</p>
+<div class="card">
+<h3>Evidence</h3>
+<p>The Product Backlog is on a Trello board called "GoClean app" and holds over 100 items. Each item is a user story with a checklist of tasks.</p>
+<table>
+<tr><th>Area</th><th>Example backlog items</th></tr>
+<tr><td>Customer features</td><td>Login, registration, order booking, order tracking, order history, profile</td></tr>
+<tr><td>Admin features</td><td>Driver assignment, admin dashboard, payments</td></tr>
+<tr><td>Design</td><td>Brand guide, logo, wireframes, responsive layouts</td></tr>
+<tr><td>Technical</td><td>Database setup, backend APIs, security, hosting and deployment</td></tr>
+<tr><td>Quality and delivery</td><td>Testing, pilot test, documentation, final presentation</td></tr>
+</table>
+<figure><img src="trello-backlog.png" alt="Trello Product Backlog" onerror="this.parentElement.style.display='none'"><figcaption>The GoClean Product Backlog on Trello.</figcaption></figure>
+<a class="btn" href="PASTE-YOUR-TRELLO-LINK-HERE">View the Trello board</a>
+</div>
+<div class="reflect"><b>Reflection (STAR)</b><dl class="star">
+<dt>Situation</dt><dd>The project runs from July to the end of October, so we needed one complete list of the work.</dd>
+<dt>Task</dt><dd>Build a Product Backlog of at least 100 items in Trello.</dd>
+<dt>Action</dt><dd>I learned Trello from scratch, created the board and cards, and added a checklist of tasks to every card.</dd>
+<dt>Result</dt><dd>All the work is visible in one place and nothing gets lost. Next time I would add priority labels (must, should, could) from the start.</dd></dl></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>4. Sprint Backlog</h2>
+<p class="sub">The items we pull from the Product Backlog into each weekly sprint.</p>
+<div class="card">
+<h3>Evidence</h3>
+<table>
+<tr><th>Sprint</th><th>Dates</th><th>Sprint goal</th><th>Outcome</th></tr>
+<tr><td>1</td><td>21 – 24 July</td><td>Validate the idea and research the market</td><td>Surveys, customer persona and competitor research completed</td></tr>
+<tr><td>2</td><td>28 – 31 July</td><td>Wireframes and the first coded page</td><td>Wireframes finished; landing page built in HTML, CSS and JavaScript</td></tr>
+<tr><td>3</td><td>4 – 7 August</td><td>Brand guide</td><td>Colours, logo and fonts finalised and presented to the class; Login and Registration coding moved to the next sprint</td></tr>
+</table>
+<p>Each sprint runs Tuesday to Friday. Cards move from To Do to Doing to Done as work happens.</p>
+<figure><img src="trello-sprint.png" alt="Trello sprint board" onerror="this.parentElement.style.display='none'"><figcaption>Sprint lists on the GoClean Trello board.</figcaption></figure>
+</div>
+<div class="reflect"><b>Reflection (STAR)</b><dl class="star">
+<dt>Situation</dt><dd>With 100+ backlog items, we could not work on everything at once.</dd>
+<dt>Task</dt><dd>Plan realistic weekly sprints by choosing a small set of items for each one.</dd>
+<dt>Action</dt><dd>I set a goal for each sprint and pulled only the matching items. In early August the brand guide took priority, so I moved the Login coding to the next sprint.</dd>
+<dt>Result</dt><dd>Each week felt manageable. I learned a sprint backlog should be adjusted honestly, not forced.</dd></dl></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>5. Agile Logbook</h2>
+<p class="sub">A weekly record of what I completed, planned and what blocked me.</p>
+<div class="card">
+<h3>Evidence</h3>
+<table>
+<tr><th>Week</th><th>Highlights</th><th>Logbook</th></tr>
+<tr><td>14 – 17 July</td><td>Prepared and delivered the project introduction to the lecturer</td><td><a href="PRP37XS_Agile_Logbook_14-17_July.docx">Download</a></td></tr>
+<tr><td>21 – 24 July</td><td>Set up Trello; completed Sprint 1 research</td><td><a href="PRP37XS_Agile_Logbook_21-24_July.docx">Download</a></td></tr>
+<tr><td>28 – 31 July</td><td>Finished wireframes; coded the landing page</td><td><a href="PRP37XS_Agile_Logbook_28-31_July.docx">Download</a></td></tr>
+<tr><td>4 – 7 August</td><td>Created and presented the brand guide</td><td><a href="PRP37XS_Agile_Logbook_4-7_August.docx">Download</a></td></tr>
+</table>
+<p><b>Sample entry, Friday 7 August.</b> Completed: presented the GoClean brand guide to the lecturer and class. Planned: apply the guide to the landing page and resume the Login and Registration pages. Impediments: none outstanding.</p>
+<figure><img src="logbook-page.png" alt="Completed Agile logbook page" onerror="this.parentElement.style.display='none'"><figcaption>A completed weekly Agile logbook.</figcaption></figure>
+</div>
+<div class="reflect"><b>Reflection (STAR)</b><dl class="star">
+<dt>Situation</dt><dd>The team needed a record of daily progress, plans and problems across the whole project.</dd>
+<dt>Task</dt><dd>Complete a logbook entry every week covering what was done, planned and blocked.</dd>
+<dt>Action</dt><dd>I filled in the taskboard, walkthrough and daily entries each week, and named blockers such as learning Trello and waiting on survey responses.</dd>
+<dt>Result</dt><dd>The entries show how our plan moved from the idea, to wireframes, to coding, to branding. Naming blockers helped me fix them sooner. Next time I would write entries daily.</dd></dl></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>How it all connects</h2>
+<div class="card"><p>The charter set our roles and rules. Those roles shaped the tasks inside each user story. The user stories form the Product Backlog on Trello, and each sprint pulls a goal-sized slice of it into the Sprint Backlog. The logbook records what happened in each sprint, including where the plan changed. Together they show me moving from a vague list of phases to a working Agile process.</p></div>
+</div></section>
+
+<footer>© 2026 Oratilwe Cathrine Komane · Cape Town, South Africa</footer>
+</body>
+</html>
